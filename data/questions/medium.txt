@@ -1,0 +1,104 @@
+# Disciple (medium). One question per line:
+# question | correct answer | wrong | wrong | wrong | book chapter:verse[-verse]
+# Run `npm run questions` after editing.
+
+How old was Jesus when he stayed behind in the Temple among the teachers?|Twelve|Eight|Fifteen|Thirty|luke 2:42-46
+What new name did God give to Abram?|Abraham|Israel|Isaac|Abimelech|genesis 17:5
+What new name was Jacob given after wrestling until daybreak?|Israel|Judah|Ephraim|Peniel|genesis 32:28
+Who was Jacob's twin brother?|Esau|Laban|Ishmael|Reuben|genesis 25:25-26
+For what did Esau sell his birthright?|Bread and lentil stew|A bag of silver|A flock of goats|A fine robe|genesis 25:34
+What did Lot's wife become when she looked back?|A pillar of salt|A stone statue|A withered tree|A heap of ashes|genesis 19:26
+What did Jacob see reaching to heaven in his dream?|A stairway|A great tree|A tower of fire|A golden lampstand|genesis 28:12
+For which woman did Jacob offer to serve Laban seven years?|Rachel|Leah|Bilhah|Dinah|genesis 29:18
+Whose dreams of cows and grain did Joseph interpret to foretell famine?|Pharaoh's|Potiphar's|Laban's|The baker's|genesis 41:25-30
+What was the last of the plagues on Egypt?|The death of the firstborn|Three days of darkness|A swarm of locusts|A storm of hail|exodus 12:29
+The blood of which animal marked the doorposts at the first Passover?|A lamb|A bull|A dove|A heifer|exodus 12:5-7
+What came out when Moses struck the rock at Horeb?|Water|Oil|Honey|Fire|exodus 17:6
+How many men did Moses send from Israel to spy out the land?|Twelve|Two|Ten|Seven|deuteronomy 1:23
+Which two men who spied out the land urged Israel to trust God?|Joshua and Caleb|Aaron and Hur|Eldad and Medad|Nadab and Abihu|numbers 14:6-9
+Whose donkey spoke to him?|Balaam|Balak|Korah|Jethro|numbers 22:28
+Which woman of Jericho hid Joshua's messengers?|Rahab|Delilah|Tamar|Jael|joshua 6:17
+Which prophetess judged Israel under a palm tree?|Deborah|Miriam|Huldah|Noadiah|judges 4:4-5
+With how many men did God promise Gideon victory over Midian?|Three hundred|One thousand|Seventy|Ten thousand|judges 7:7
+Whose silent, fervent prayer for a son made Eli think she was drunk?|Hannah|Peninnah|Sarah|Rebekah|1_samuel 1:13
+Which son of Saul became David's closest friend?|Jonathan|Abner|Joab|Ishbosheth|1_samuel 18:1-3
+Which prophet anointed David in the midst of his brothers?|Samuel|Nathan|Gad|Elijah|1_samuel 16:13
+Which prophet confronted David with the words "You are the man"?|Nathan|Samuel|Gad|Ahijah|2_samuel 12:7
+Which of David's sons proclaimed himself king at Hebron?|Absalom|Amnon|Solomon|Chileab|2_samuel 15:10
+Which city became the capital where David reigned over all Israel?|Jerusalem|Bethlehem|Samaria|Shechem|2_samuel 5:5
+Who built the first Temple in Jerusalem?|Solomon|David|Zerubbabel|Hezekiah|1_kings 6:14
+Which visitor came to test Solomon with hard questions?|The queen of Sheba|Pharaoh's daughter|Queen Vashti|Queen Athaliah|1_kings 10:1
+On which mountain did Elijah face the prophets of Baal?|Carmel|Sinai|Nebo|Gilboa|1_kings 18:19-20
+Which queen put the prophets of the LORD to death?|Jezebel|Athaliah|Delilah|Herodias|1_kings 18:4
+What creatures brought Elijah food by the brook?|Ravens|Eagles|Doves|Sparrows|1_kings 17:4-6
+Which Syrian commander was cleansed of leprosy in the Jordan?|Naaman|Ben Hadad|Hazael|Sisera|2_kings 5:14
+Who asked for a double portion of Elijah's spirit?|Elisha|Gehazi|Obadiah|Micaiah|2_kings 2:9
+Which three men came out of the fiery furnace unharmed?|Shadrach, Meshach, and Abednego|Daniel, Ezra, and Nehemiah|Joel, Amos, and Hosea|Eliphaz, Bildad, and Zophar|daniel 3:26-27
+What interrupted King Belshazzar's great feast?|A hand writing on the wall|A statue falling down|A sudden earthquake|Lions entering the hall|daniel 5:5
+Which prophet answered God, "Here I am. Send me!"?|Isaiah|Jeremiah|Ezekiel|Amos|isaiah 6:8
+Which prophet was told to speak to a valley of dry bones?|Ezekiel|Daniel|Jeremiah|Zechariah|ezekiel 37:4-5
+Which prophet foretold that a ruler would come from Bethlehem?|Micah|Nahum|Haggai|Obadiah|micah 5:2
+Which prophet foretold, "The virgin will conceive, and bear a son"?|Isaiah|Micah|Hosea|Zephaniah|isaiah 7:14
+To which great city did Jonah preach repentance?|Nineveh|Babylon|Tarshish|Damascus|jonah 3:3-4
+Who inspired the people to rebuild Jerusalem's walls after the exile?|Nehemiah|Ezekiel|Zerubbabel|Haggai|nehemiah 2:17-18
+Which Persian king decreed that the exiles could return to build the Temple?|Cyrus|Nebuchadnezzar|Xerxes|Belshazzar|ezra 1:1-2
+"For everything there is a season" comes from which book?|Ecclesiastes|Proverbs|Wisdom|Job|ecclesiastes 3:1
+"Trust in the LORD with all your heart" comes from which book?|Proverbs|Psalms|Sirach|Isaiah|proverbs 3:5
+Which psalm of repentance begins, "Have mercy on me, God"?|Psalm 51|Psalm 23|Psalm 91|Psalm 100|psalms 51:1
+In which book does Raphael reveal that he is a holy angel?|Tobit|Judith|Esther|Ruth|tobit 12:15
+Which priest began the revolt that his son Judas Maccabeus would lead?|Mattathias|Eleazar|Onias|Zadok|1_maccabees 2:1
+For how many days did the Maccabees celebrate the dedication of the altar?|Eight|Seven|Three|Forty|1_maccabees 4:56
+Which book says, "A faithful friend is a strong defense"?|Sirach|Proverbs|Wisdom|Ecclesiastes|sirach 6:14
+Which book says, "The souls of the righteous are in the hand of God"?|Wisdom|Sirach|Daniel|Job|wisdom 3:1
+Which falsely accused woman was saved by the young Daniel?|Susanna|Judith|Tamar|Abigail|daniel_greek 13:42-45
+Which devout man took the infant Jesus in his arms and blessed God?|Simeon|Zechariah|Nicodemus|Eli|luke 2:25-28
+Who was the father of John the Baptist?|Zechariah|Simeon|Joseph|Alphaeus|luke 1:13
+What did John the Baptist eat in the wilderness?|Locusts and wild honey|Manna and quail|Bread and fish|Figs and dates|matthew 3:4
+Which king ordered the killing of the boys in Bethlehem?|Herod|Archelaus|Augustus|Agrippa|matthew 2:16
+To which land did the Holy Family flee?|Egypt|Syria|Moab|Persia|matthew 2:13
+Which gifts did the wise men offer to Jesus?|Gold, frankincense, and myrrh|Gold, silver, and bronze|Spices, oil, and wine|Linen, pearls, and incense|matthew 2:11
+For how many days did Jesus fast in the wilderness?|Forty|Seven|Twenty-one|Three|matthew 4:2
+Who does the first Beatitude in Matthew call blessed?|The poor in spirit|The peacemakers|The gentle|The merciful|matthew 5:3
+"You are the salt of the earth... You are the ___ of the world."|light|hope|joy|heart|matthew 5:13-14
+Where did the wise man build his house?|On a rock|On the sand|Beside a river|On a mountaintop|matthew 7:24
+In which parable does seed fall on the path, rocky ground, thorns, and good soil?|The Sower|The Weeds|The Talents|The Mustard Seed|matthew 13:3-8
+Which two appeared talking with Jesus at the Transfiguration?|Moses and Elijah|Abraham and David|Isaiah and Jeremiah|Enoch and Noah|matthew 17:3
+Who sent disciples from prison to ask, "Are you he who comes?"|John the Baptist|Peter|Stephen|James|matthew 11:2-3
+Which sick man was lowered through a roof to reach Jesus?|A paralyzed man|A blind man|A man with leprosy|A deaf man|mark 2:3-4
+Of the ten lepers Jesus healed, how many turned back to thank him?|One|Two|Five|Ten|luke 17:15-17
+Who said, "Lord, I'm not worthy for you to come under my roof"?|A centurion|A synagogue ruler|A tax collector|A Pharisee|matthew 8:8
+Mary's song begins, "My soul ___ the Lord."|magnifies|blesses|seeks|awaits|luke 1:46
+What name did Jesus give James and John, the sons of Zebedee?|Sons of Thunder|Sons of Light|Fishers of Men|Sons of Encouragement|mark 3:17
+Which disciple brought his brother Simon Peter to Jesus?|Andrew|Philip|Nathanael|James|john 1:40-42
+What did Jesus offer to the Samaritan woman at the well?|Living water|New wine|Heavenly bread|Anointing oil|john 4:10
+After the feeding of the five thousand, Jesus declared, "I am the ___."|bread of life|true vine|good shepherd|bright morning star|john 6:35
+Complete: "I am the vine. You are the ___."|branches|fruit|leaves|gardeners|john 15:5
+What did Jesus do as he approached the tomb of Lazarus?|He wept|He laughed|He slept|He sang|john 11:35
+From the cross, to whom did Jesus entrust his mother?|The beloved disciple|Simon Peter|Joseph of Arimathea|Nicodemus|john 19:26-27
+Who asked for Jesus' body and laid it in his own new tomb?|Joseph of Arimathea|Nicodemus|Simon of Cyrene|Cleopas|matthew 27:57-60
+Which prisoner did Pilate release instead of Jesus?|Barabbas|Barsabbas|Barnabas|Bartimaeus|mark 15:15
+At Emmaus, the two disciples recognized Jesus as he did what?|Broke the bread|Showed his wounds|Walked on water|Opened the scrolls|luke 24:30-31
+Who was chosen to take the place of Judas among the apostles?|Matthias|Barnabas|Silas|Joseph Barsabbas|acts 1:26
+About how many souls were added on the day of Pentecost?|Three thousand|Five hundred|Seven thousand|One hundred twenty|acts 2:41
+Which couple sold a possession and kept back part of the price?|Ananias and Sapphira|Aquila and Priscilla|Felix and Drusilla|Andronicus and Junia|acts 5:1-2
+Who baptized the Ethiopian official on the road?|Philip|Peter|Stephen|Paul|acts 8:38
+Which centurion of Caesarea was visited by an angel before meeting Peter?|Cornelius|Julius|Crispus|Claudius|acts 10:1-3
+Where were the disciples first called Christians?|Antioch|Jerusalem|Rome|Corinth|acts 11:26
+Who sang hymns with Paul in the prison at midnight?|Silas|Barnabas|Timothy|Luke|acts 16:25
+Which man's nickname meant "Son of Encouragement"?|Barnabas|Silas|Apollos|Titus|acts 4:36
+On which island was Paul shipwrecked and bitten by a viper?|Malta|Crete|Cyprus|Patmos|acts 28:1-3
+"The wages of sin is death, but the free gift of God is ___."|eternal life|endless joy|perfect peace|great wisdom|romans 6:23
+"I can do all things through ___, who strengthens me."|Christ|the Law|the angels|wisdom|philippians 4:13
+Which letter urges us to "put on the whole armor of God"?|Ephesians|Galatians|Colossians|Romans|ephesians 6:11
+According to Saint Paul, "Love is patient and is ___."|kind|strong|wise|silent|1_corinthians 13:4
+Which letter teaches that "faith apart from works is dead"?|James|Romans|Hebrews|1 Peter|james 2:26
+"Faith is assurance of things ___ for, proof of things not seen."|hoped|prayed|longed|asked|hebrews 11:1
+On which island did John receive his vision?|Patmos|Malta|Cyprus|Crete|revelation 1:9
+In Revelation the Lord says, "I am the Alpha and the ___."|Omega|Beta|Sigma|Delta|revelation 22:13
+To how many assemblies in Asia does John address Revelation?|Seven|Three|Ten|Twelve|revelation 1:4
+Whom did Paul call "my true child in faith"?|Timothy|Onesimus|Silas|Apollos|1_timothy 1:2
+Paul wrote to Philemon on behalf of which man?|Onesimus|Tychicus|Epaphras|Archippus|philemon 1:10
+According to Saint Paul, what kind of giver does God love?|A cheerful giver|A secret giver|A wealthy giver|A careful giver|2_corinthians 9:7
+"Come to me, all you who labor and are heavily burdened, and I will give you ___."|rest|strength|wisdom|riches|matthew 11:28
+How often did Jesus tell Peter to forgive his brother?|Seventy times seven|Seven times|Ten times|Three times a day|matthew 18:22
+Who walked with God and was not found, for God took him?|Enoch|Methuselah|Seth|Lamech|genesis 5:24

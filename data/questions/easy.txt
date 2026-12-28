@@ -1,0 +1,104 @@
+# Seeker (easy). One question per line:
+# question | correct answer | wrong | wrong | wrong | book chapter:verse[-verse]
+# Run `npm run questions` after editing.
+
+Who built the ark to survive the great flood?|Noah|Moses|Abraham|David|genesis 6:13-14
+What did God call into being on the very first day of creation?|Light|The sun and moon|The animals|Dry land|genesis 1:3-5
+What was the name of the first man?|Adam|Abel|Seth|Enoch|genesis 5:1-2
+What was the name of the first woman?|Eve|Sarah|Rebekah|Rachel|genesis 3:20
+In which garden did God place the first man?|Eden|Gethsemane|Shushan|Uzza|genesis 2:8
+What did God set in the clouds as a sign of his promise to Noah?|A rainbow|A dove|A bright star|A pillar of fire|genesis 9:13
+Who was the first child born to Adam and Eve?|Cain|Abel|Seth|Noah|genesis 4:1
+Which son of Jacob received a coat of many colors?|Joseph|Benjamin|Judah|Reuben|genesis 37:3
+Which baby was hidden in a basket among the reeds by the river?|Moses|Samuel|Isaac|John|exodus 2:3
+From what did God call out to Moses in the wilderness?|A burning bush|A whirlwind|A deep well|A golden altar|exodus 3:2-4
+Which sea did the Israelites pass through as on dry land?|The Red Sea|The Dead Sea|The Sea of Galilee|The Great Sea|hebrews 11:29
+How many commandments did God write on the stone tablets?|Ten|Seven|Twelve|Five|deuteronomy 4:13
+What did Israel call the food God sent from heaven in the wilderness?|Manna|Matzah|Barley loaves|Pomegranates|exodus 16:31
+Which young shepherd defeated the giant Goliath?|David|Jonathan|Saul|Solomon|1_samuel 17:50
+What did David use to strike down Goliath?|A sling and a stone|A long spear|A bow and arrow|A bronze sword|1_samuel 17:49-50
+Who was swallowed by a great fish?|Jonah|Elijah|Peter|Job|jonah 1:17
+Who was thrown into a den of lions for praying to God?|Daniel|Joseph|Jeremiah|Elisha|daniel 6:16
+Which strong man lost his strength when his hair was cut?|Samson|Gideon|Goliath|Absalom|judges 16:19
+Which king asked God for an understanding heart to govern his people?|Solomon|Saul|Herod|Ahab|1_kings 3:9-12
+Who was the first king of Israel?|Saul|David|Solomon|Samuel|1_samuel 11:15
+Which queen bravely asked the king to spare her people?|Esther|Vashti|Jezebel|Bathsheba|esther 7:3
+Who said to Naomi, "Where you go, I will go"?|Ruth|Orpah|Rachel|Hannah|ruth 1:16
+Complete Psalm 23: "The LORD is my ___; I shall lack nothing."|shepherd|rock|light|fortress|psalms 23:1
+Which prophet was taken up to heaven in a whirlwind?|Elijah|Elisha|Isaiah|Ezekiel|2_kings 2:11
+Who kept blessing God even after losing everything?|Job|Lot|Esau|Jonah|job 1:21-22
+In which town was Jesus born?|Bethlehem|Nazareth|Jerusalem|Capernaum|matthew 2:1
+What was the name of Jesus' mother?|Mary|Elizabeth|Martha|Anna|matthew 1:18
+Which angel announced to Mary that she would bear a son?|Gabriel|Michael|Raphael|Uriel|luke 1:26-27
+Where did Mary lay the newborn Jesus?|In a manger|In a cedar cradle|On a stone bench|In a woven basket|luke 2:7
+What did the wise men follow to find the child Jesus?|A star|A shepherd|A dove|A pillar of cloud|matthew 2:9-10
+Who baptized Jesus in the Jordan River?|John the Baptist|Peter|Andrew|Zechariah|matthew 3:13
+Who was the husband of Mary and guardian of Jesus?|Joseph|Zechariah|Simeon|Cleopas|matthew 1:19-20
+At the wedding in Cana, what did Jesus turn water into?|Wine|Oil|Milk|Honey|john 2:9
+How many apostles did Jesus choose from among his disciples?|Twelve|Seven|Ten|Seventy|luke 6:13
+How many loaves did Jesus use to feed the five thousand?|Five|Two|Seven|Twelve|matthew 14:17-19
+During a stormy night, Jesus came to his disciples walking on what?|The sea|The clouds|A bridge|The sand|matthew 14:25
+Who climbed a sycamore tree so he could see Jesus?|Zacchaeus|Nicodemus|Bartimaeus|Matthias|luke 19:2-4
+Whom did Jesus call out of the tomb at Bethany?|Lazarus|Jairus|Stephen|Bartholomew|john 11:43-44
+In which parable does a traveler stop to care for a wounded man?|The Good Samaritan|The Prodigal Son|The Lost Coin|The Sower|luke 10:33-34
+Which disciple stepped out of the boat and walked on the water?|Peter|John|James|Thomas|matthew 14:29
+What did Jesus name as the first and great commandment?|Love the Lord your God with all your heart|Keep the Sabbath day holy|Offer sacrifices every day|Fast twice every week|matthew 22:37-38
+Which disciple betrayed Jesus?|Judas Iscariot|Simon Peter|Thomas|Matthew|matthew 26:14-16
+How much was Judas paid to betray Jesus?|Thirty pieces of silver|Ten pieces of silver|Fifty pieces of gold|One hundred denarii|matthew 26:15
+How many times did Peter deny Jesus before the rooster crowed?|Three|Two|Seven|Once|luke 22:61
+Where did Jesus pray on the night he was arrested?|Gethsemane|Mount Sinai|Bethany|The Temple|matthew 26:36
+What did the soldiers place on Jesus' head to mock him?|A crown of thorns|A golden crown|A laurel wreath|A linen turban|matthew 27:29
+On which day was Jesus raised from the dead?|The third day|The second day|The seventh day|The fortieth day|1_corinthians 15:3-4
+Which disciple said he would not believe until he saw the wounds?|Thomas|Philip|Bartholomew|Andrew|john 20:24-25
+Which apostle was sitting at a tax office when Jesus called him?|Matthew|Peter|James|Simon the Zealot|matthew 9:9
+What were Peter and Andrew doing when Jesus called them?|Casting a net to fish|Plowing a field|Collecting taxes|Building a house|matthew 4:18
+To whom did Jesus say, "On this rock I will build my assembly"?|Peter|John|James|Matthew|matthew 16:18
+Complete the Lord's Prayer: "Our Father in heaven, may your name be ___."|kept holy|praised forever|lifted high|known to all|matthew 6:9
+The Spirit of God descended on Jesus at his baptism like what?|A dove|An eagle|A flame|A lamb|matthew 3:16
+At Pentecost, what appeared and rested on each of the disciples?|Tongues like fire|White doves|Crowns of light|Olive branches|acts 2:3
+Who was surrounded by a light from the sky on the road to Damascus?|Saul|Peter|Stephen|Barnabas|acts 9:3-4
+Who was the first Christian martyr, stoned while praying?|Stephen|James|Peter|Philip|acts 7:59
+Which is the first book of the Bible?|Genesis|Exodus|Matthew|Psalms|genesis 1:1
+Which is the last book of the Bible?|Revelation|Jude|Acts|Malachi|revelation 22:20-21
+Complete John 3:16: "For God so loved the world, that he gave his ___."|one and only Son|only prophet|holy law|greatest angel|john 3:16
+Which fruit of the Spirit is listed first in Galatians?|Love|Joy|Peace|Patience|galatians 5:22
+Which three remain, according to Saint Paul?|Faith, hope, and love|Joy, peace, and patience|Wisdom, power, and glory|Grace, mercy, and truth|1_corinthians 13:13
+Which son did Sarah bear to Abraham in her old age?|Isaac|Ishmael|Jacob|Joseph|genesis 21:2-3
+For how many days and nights did the rain fall during the flood?|Forty|Seven|Twelve|One hundred|genesis 7:12
+Which bird brought Noah a freshly plucked olive leaf?|A dove|A raven|A sparrow|An eagle|genesis 8:11
+What did the people try to build so its top would reach the sky?|A tower|A temple|A city wall|A pyramid|genesis 11:4
+Which city's walls fell flat when the people shouted?|Jericho|Ai|Bethel|Nineveh|joshua 6:20
+Who did God appoint to lead Israel after Moses died?|Joshua|Caleb|Aaron|Gideon|joshua 1:1-2
+What idol did the people make while Moses was on the mountain?|A golden calf|A bronze serpent|A silver dove|A stone lion|exodus 32:4
+Who was Moses' brother, chosen to serve as priest?|Aaron|Hur|Eleazar|Joshua|exodus 28:1
+Which boy answered, "Speak; for your servant hears"?|Samuel|David|Solomon|Josiah|1_samuel 3:10
+What did Jesus ride as he entered Jerusalem?|A young donkey|A white horse|A camel|A chariot|john 12:14
+Which branches did the crowd take to welcome Jesus to Jerusalem?|Palm branches|Olive branches|Cedar branches|Fig branches|john 12:13
+What did Jesus calm with the words "Peace! Be still!"?|A storm|A crowd|A fire|A quarrel|mark 4:39
+Who washed his hands before the crowd and handed Jesus over?|Pontius Pilate|King Herod|Caiaphas|A centurion|matthew 27:24
+Who was compelled to carry Jesus' cross?|Simon of Cyrene|Joseph of Arimathea|Nicodemus|Barabbas|mark 15:21
+Who first recognized the risen Jesus when he called her by name?|Mary Magdalene|Martha|Joanna|Salome|john 20:16-18
+Complete: "I am the way, the truth, and the ___."|life|light|door|vine|john 14:6
+Jesus said, "I am the good ___."|shepherd|teacher|servant|king|john 10:11
+Jesus said, "I am the ___ of the world."|light|judge|hope|king|john 8:12
+What does the Golden Rule tell us to do for others?|What we want them to do for us|What they have done to us|Whatever the law requires|Only what will be repaid|matthew 7:12
+Complete the angel's greeting: "Rejoice, you highly favored one! The Lord is ___."|with you|coming soon|great|near|luke 1:28
+Which relative of Mary became the mother of John the Baptist?|Elizabeth|Anna|Martha|Salome|luke 1:36
+Which sisters welcomed Jesus into their home?|Martha and Mary|Rachel and Leah|Ruth and Orpah|Mary and Salome|luke 10:38-39
+Jesus said the Kingdom of God belongs to those like whom?|Little children|Wise teachers|Wealthy rulers|Mighty warriors|mark 10:14
+The shepherd leaves how many sheep to search for the one that is lost?|Ninety-nine|Nine|Eleven|Forty|luke 15:4
+When the prodigal son returned, what did his father do?|He ran and embraced him|He refused to see him|He made him a hired servant|He sent him away|luke 15:20
+At the Last Supper, how did Jesus show humble service?|He washed their feet|He gave them silver|He anointed their heads|He made them new robes|john 13:5
+Jesus broke the bread at the Last Supper and said, "This is my ___."|body|promise|gift|word|luke 22:19
+Which of these is one of the Ten Commandments?|Honor your father and your mother|Pray seven times a day|Sell all that you own|Never travel after sunset|exodus 20:12
+Which book is a collection of 150 sacred songs and prayers?|Psalms|Proverbs|Lamentations|Song of Songs|psalms 150:6
+Whose name opens the book of Proverbs?|Solomon|Moses|Isaiah|Ezra|proverbs 1:1
+From what did God make the first woman?|A rib of the man|Dust of the ground|Water from a river|A branch of a tree|genesis 2:21-22
+Whom did Cain kill in the field?|Abel|Seth|Enoch|Jubal|genesis 4:8
+Which Pharisee came to Jesus by night?|Nicodemus|Gamaliel|Caiaphas|Simon|john 3:1-2
+What was Bartimaeus unable to do before Jesus healed him?|See|Hear|Walk|Speak|mark 10:46-52
+Which angel traveled with the young man Tobias?|Raphael|Gabriel|Michael|Uriel|tobit 5:4
+Which widow saved her people by defeating the general Holofernes?|Judith|Deborah|Naomi|Jael|judith 13:6-8
+In which town of Galilee did Jesus grow up?|Nazareth|Bethlehem|Jericho|Emmaus|luke 2:39-40
+Which creature tempted Eve in the garden?|A serpent|A lion|A raven|A scorpion|genesis 3:1
+After forty days, what did the disciples watch the risen Jesus do?|Ascend into heaven|Calm the sea|Walk on water|Turn water into wine|acts 1:9
