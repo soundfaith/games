@@ -10,6 +10,27 @@ export const LEVELS: Record<Level, { name: string; tier: string; blurb: string; 
 
 export const LEVEL_IDS = Object.keys(LEVELS) as Level[]
 
+/** Completed quests needed at a level before the next level unlocks. */
+export const UNLOCK_AFTER = 7
+
+export const completedAt = (state: GameState, level: Level): number =>
+  Object.values(state.history).filter((record) => record.level === level).length
+
+export function unlockedLevels(state: GameState): Level[] {
+  const unlocked: Level[] = [LEVEL_IDS[0]]
+  for (let i = 1; i < LEVEL_IDS.length; i++) {
+    if (completedAt(state, LEVEL_IDS[i - 1]) < UNLOCK_AFTER) break
+    unlocked.push(LEVEL_IDS[i])
+  }
+  return unlocked
+}
+
+/** The chosen level if it is unlocked, otherwise the highest unlocked level. */
+export function activeLevel(state: GameState): Level {
+  const unlocked = unlockedLevels(state)
+  return unlocked.includes(state.level) ? state.level : unlocked[unlocked.length - 1]
+}
+
 export const initialState = (): GameState => ({
   level: 'easy',
   points: 0,

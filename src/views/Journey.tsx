@@ -1,3 +1,4 @@
+import { House } from 'lucide-react'
 import { motion } from 'motion/react'
 import { useState } from 'react'
 import { AnimatedNumber } from '../components/ui'
@@ -24,6 +25,9 @@ export function Journey({ state, today, onReset }: { state: GameState; today: st
   return (
     <motion.div initial="hidden" animate="show" transition={{ staggerChildren: 0.08 }} className="mx-auto max-w-4xl pt-8 sm:pt-16">
       <motion.header variants={rise}>
+        <a href="#/" className="btn btn-secondary mb-8 min-h-11 px-5 text-sm">
+          <House className="size-4" /> Back to home
+        </a>
         <p className="eyebrow">Your journey</p>
         <h1 className="font-display mt-4 text-4xl text-balance sm:text-6xl">
           Little by little, <em className="text-gold">day by day.</em>

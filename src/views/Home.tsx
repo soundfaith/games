@@ -4,7 +4,7 @@ import { LevelPicker } from '../components/LevelPicker'
 import { StreakCard } from '../components/StreakCard'
 import { Countdown } from '../components/ui'
 import { rise } from '../components/variants'
-import { DAILY_COUNT, LEVELS, currentStreak, isQuestComplete, parseDateKey, todaysQuest } from '../game/logic'
+import { DAILY_COUNT, LEVELS, activeLevel, currentStreak, isQuestComplete, parseDateKey, todaysQuest } from '../game/logic'
 import type { GameState, Level } from '../game/types'
 
 type Props = {
@@ -19,10 +19,10 @@ export function Home({ state, today, onSelectLevel, onShare }: Props) {
   const done = isQuestComplete(state, today)
   const answered = done ? DAILY_COUNT : (quest?.answers.length ?? 0)
   const lockedTo = !done && answered > 0 ? quest?.level : undefined
-  const level = lockedTo ?? state.level
+  const level = lockedTo ?? activeLevel(state)
   const results = state.history[today]?.results ?? quest?.answers.map((a) => a.correct) ?? []
   const streak = currentStreak(state, today)
-
+  const firstVisit = Object.keys(state.history).length === 0 && !done && answered === 0
   return (
     <motion.div
       initial="hidden"
@@ -38,6 +38,10 @@ export function Home({ state, today, onSelectLevel, onShare }: Props) {
               <>
                 Well done. <em className="text-gold">Rest in the Word.</em>
               </>
+            ) : firstVisit ? (
+              <>
+                How well do you <em className="text-gold">know the Word?</em>
+              </>
             ) : (
               <>
                 Three questions. <em className="text-gold">One quiet moment.</em>
@@ -49,10 +53,12 @@ export function Home({ state, today, onSelectLevel, onShare }: Props) {
               <>
                 A new quest arrives in <strong className="font-bold text-ink"><Countdown /></strong>. Keep answering for as long as you like.
               </>
+            ) : firstVisit ? (
+              <>Three short questions a day, from easy to deep. See the Scripture behind each answer and build your streak one day at a time.</>
             ) : streak > 0 ? (
               <>Answer today’s quest to grow your {streak}-day streak.</>
             ) : (
-              <>A short daily quest through Scripture. Finish today’s to start your streak.</>
+              <>Answer today’s three questions to start a new streak.</>
             )}
           </p>
         </motion.section>
@@ -90,7 +96,7 @@ export function Home({ state, today, onSelectLevel, onShare }: Props) {
             ) : (
               <a href="#/daily" className="btn btn-primary group relative overflow-hidden sm:px-10">
                 <span className="shimmer absolute inset-0" aria-hidden="true" />
-                <span className="relative">{answered ? 'Resume today’s quest' : 'Begin today’s quest'}</span>
+                <span className="relative">{answered ? 'Resume today’s quest' : firstVisit ? 'Start your first quest' : 'Begin today’s quest'}</span>
                 <ArrowRight className="relative size-5 transition group-hover:translate-x-1" />
               </a>
             )}

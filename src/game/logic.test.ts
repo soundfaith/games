@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import easy from '../data/easy.json'
-import { currentStreak, dailyQuestions, initialState, nextPractice, recordAnswer, shiftDate } from './logic'
+import { UNLOCK_AFTER, activeLevel, currentStreak, dailyQuestions, initialState, nextPractice, recordAnswer, shiftDate, unlockedLevels } from './logic'
 import type { GameState, Question } from './types'
 
 const pool = easy as Question[]
@@ -57,5 +57,21 @@ describe('free play', () => {
   it('serves unseen questions before missed ones', () => {
     const seen = Object.fromEntries(pool.slice(1).map((q) => [q.id, { right: 0, wrong: 1, last: false, at: 1 }]))
     expect(nextPractice(pool, seen, new Set()).id).toBe(pool[0].id)
+  })
+})
+
+describe('level ladder', () => {
+  const completed = (level: 'easy' | 'medium', count: number) =>
+    Object.fromEntries(Array.from({ length: count }, (_, i) => [`2026-01-${String(i + 1).padStart(2, '0')}`, { level, results: [true, true, true] }]))
+
+  it('unlocks each level after enough completed quests at the level below', () => {
+    expect(unlockedLevels({ ...initialState(), history: completed('easy', UNLOCK_AFTER - 1) })).toEqual(['easy'])
+    expect(unlockedLevels({ ...initialState(), history: completed('easy', UNLOCK_AFTER) })).toEqual(['easy', 'medium'])
+    expect(unlockedLevels({ ...initialState(), history: completed('medium', UNLOCK_AFTER) })).toEqual(['easy'])
+  })
+
+  it('falls back to the highest unlocked level when the chosen one is still locked', () => {
+    expect(activeLevel({ ...initialState(), level: 'hard' })).toBe('easy')
+    expect(activeLevel({ ...initialState(), level: 'medium', history: completed('easy', UNLOCK_AFTER) })).toBe('medium')
   })
 })

@@ -2,7 +2,7 @@ import { Infinity as InfinityIcon } from 'lucide-react'
 import { AnimatePresence, motion } from 'motion/react'
 import { useCallback, useRef, useState } from 'react'
 import { feedback } from '../game/feedback'
-import { DAILY_COUNT, LEVELS, LEVEL_IDS, dailyQuestions, isQuestComplete, nextPractice, pointsFor, recordAnswer, todaysQuest } from '../game/logic'
+import { DAILY_COUNT, LEVELS, LEVEL_IDS, dailyQuestions, isQuestComplete, nextPractice, pointsFor, recordAnswer, todaysQuest, unlockedLevels } from '../game/logic'
 import type { UpdateGame } from '../game/store'
 import type { GameState, Level, Question } from '../game/types'
 import { QuestionView, TopBar } from './Quiz'
@@ -47,23 +47,44 @@ export function DailyPlay(props: PlayProps & { onShare: (questDate: string) => v
   })
   const [index, setIndex] = useState(() => todaysQuest(state, questDate)?.answers.length ?? 0)
   const [finished, setFinished] = useState(() => isQuestComplete(state, questDate))
+  const [bonus, setBonus] = useState(false)
   const [celebrate, setCelebrate] = useState(false)
   const question = questions[index]
   const { answer, choose, reset } = useAnswering(props, question, questDate)
   const results = todaysQuest(state, questDate)?.answers.map((a) => a.correct) ?? []
 
-  const next = useCallback(() => {
-    reset()
-    if (index + 1 < DAILY_COUNT) return setIndex(index + 1)
-    setCelebrate(true)
-    setFinished(true)
-    feedback('complete', state.sound)
-  }, [index, reset, state.sound])
+  // Bonus questions continue in place after the quest, and never touch the streak.
+  const advance = useCallback(
+    (keepGoing: boolean) => {
+      reset()
+      if (index + 1 < DAILY_COUNT) return setIndex(index + 1)
+      setCelebrate(true)
+      setFinished(true)
+      setBonus(keepGoing)
+      feedback('complete', state.sound)
+    },
+    [index, reset, state.sound],
+  )
 
-  if (finished || !question) {
-    return <Summary state={state} today={today} questDate={questDate} pool={pool}     celebrate={celebrate} onShare={() => onShare(questDate)} />
+  if (bonus) {
+    return <PracticePlay {...props} bonus />
   }
 
+  if (finished || !question) {
+    return (
+      <Summary
+        state={state}
+        today={today}
+        questDate={questDate}
+        pool={pool}
+        celebrate={celebrate}
+        onShare={() => onShare(questDate)}
+        onKeepGoing={() => setBonus(true)}
+      />
+    )
+  }
+
+  const last = index + 1 === DAILY_COUNT
   return (
     <>
       <TopBar combo={state.combo} points={state.points} earned={answer?.earned ?? 0} earnedKey={question.id}>
@@ -92,16 +113,18 @@ export function DailyPlay(props: PlayProps & { onShare: (questDate: string) => v
           salt={questDate}
           choice={answer?.choice ?? null}
           onChoose={choose}
-          onNext={next}
-          nextLabel={index + 1 < DAILY_COUNT ? 'Next question' : 'See results'}
+          onNext={() => advance(false)}
+          nextLabel={last ? 'See results' : 'Next question'}
+          secondary={last ? { label: 'Keep going', onClick: () => advance(true) } : undefined}
         />
       </AnimatePresence>
     </>
   )
 }
 
-export function PracticePlay(props: PlayProps & { onSelectLevel: (level: Level) => void }) {
-  const { state, today, pool, level, onSelectLevel } = props
+export function PracticePlay(props: PlayProps & { onSelectLevel?: (level: Level) => void; bonus?: boolean }) {
+  const { state, today, pool, level, onSelectLevel, bonus = false } = props
+  const unlocked = unlockedLevels(state)
   // Keeps today's unanswered quest questions (and recent ones) out of free play.
   const [recent] = useState(() => new Set(isQuestComplete(state, today) ? [] : dailyQuestions(pool, level, today).map((q) => q.id)))
   const [question, setQuestion] = useState(() => nextPractice(pool, state.seen, recent))
@@ -121,24 +144,32 @@ export function PracticePlay(props: PlayProps & { onSelectLevel: (level: Level) 
       <TopBar combo={state.combo} points={state.points} earned={answer?.earned ?? 0} earnedKey={`${question.id}-${round}`}>
         <div className="flex flex-col items-center gap-1">
           <p className="eyebrow flex items-center gap-1.5 whitespace-nowrap">
-            <InfinityIcon className="size-4" /> Free play
+            <InfinityIcon className="size-4" /> {bonus ? 'Bonus' : 'Free play'}
           </p>
           <p className="text-xs font-semibold whitespace-nowrap text-muted tabular-nums">{round - (answer ? 0 : 1)} answered</p>
         </div>
       </TopBar>
-      <div className="mt-5 flex justify-center gap-1.5 px-4" role="group" aria-label="Level">
-        {LEVEL_IDS.map((id) => (
-          <button
-            key={id}
-            type="button"
-            aria-pressed={id === level}
-            onClick={() => onSelectLevel(id)}
-            className={`rounded-full border px-4 py-1.5 text-xs font-bold transition ${id === level ? 'border-accent bg-accent/10 text-accent' : 'border-line text-muted hover:text-ink'}`}
-          >
-            {LEVELS[id].name}
-          </button>
-        ))}
-      </div>
+      {!bonus && (
+        <div className="mt-5 flex justify-center gap-1.5 px-4" role="group" aria-label="Level">
+          {LEVEL_IDS.map((id) => {
+            const locked = !unlocked.includes(id)
+            return (
+              <button
+                key={id}
+                type="button"
+                aria-pressed={id === level}
+                disabled={locked}
+                onClick={() => onSelectLevel?.(id)}
+                className={`rounded-full border px-4 py-1.5 text-xs font-bold transition ${
+                  id === level ? 'border-accent bg-accent/10 text-accent' : 'border-line text-muted hover:text-ink'
+                } disabled:cursor-not-allowed disabled:opacity-45`}
+              >
+                {LEVELS[id].name}
+              </button>
+            )
+          })}
+        </div>
+      )}
       <AnimatePresence mode="wait">
         <QuestionView
           key={`${question.id}-${round}`}

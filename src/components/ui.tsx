@@ -1,10 +1,12 @@
 import { animate, useReducedMotion } from 'motion/react'
 import { useEffect, useRef, useState } from 'react'
 
-export function StarMark({ className }: { className?: string }) {
+export function LogoMark({ className }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 128 128" aria-hidden="true" focusable="false">
-      <path d="M64 24c3 23 13 33 37 40-24 3-34 13-37 37-3-24-13-34-37-37 24-7 34-17 37-40Z" fill="currentColor" />
+      <path d="M36 64A28 28 0 0 1 92 64Z" fill="currentColor" />
+      <rect x="24" y="72" width="80" height="6" rx="3" fill="currentColor" opacity="0.6" />
+      <rect x="44" y="86" width="40" height="6" rx="3" fill="currentColor" opacity="0.6" />
     </svg>
   )
 }

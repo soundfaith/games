@@ -1,7 +1,7 @@
 import { ChartColumn, Flame, Moon, Sun, Volume2, VolumeX } from 'lucide-react'
 import { AnimatePresence, motion } from 'motion/react'
 import type { MouseEvent } from 'react'
-import { StarMark } from './ui'
+import { LogoMark } from './ui'
 
 export type Theme = 'light' | 'dark'
 
@@ -18,7 +18,7 @@ export function Header({ theme, onToggleTheme, sound, onToggleSound, streak }: P
     <header className="mx-auto flex w-full max-w-6xl items-center justify-between gap-2 px-4 pt-[max(1.1rem,env(safe-area-inset-top))] pb-2 sm:px-8 sm:pt-7">
       <a href="#/" className="group flex items-center gap-2.5 rounded-xl" aria-label="SoundFaith Games home">
         <span className="grid size-10 place-items-center rounded-[13px] bg-linear-to-br from-[#285b59] to-[#102f37] text-gold-bright shadow-lg ring-1 shadow-[#102f37]/20 ring-white/10 transition duration-500 group-hover:rotate-90">
-          <StarMark className="size-8" />
+          <LogoMark className="size-8" />
         </span>
         <span className="text-[1.1rem] font-extrabold tracking-[-0.045em] max-[379px]:sr-only">SoundFaith</span>
         <span className="hidden rounded-full border border-line px-2.5 py-0.5 text-[0.65rem] font-bold tracking-[0.18em] text-muted uppercase sm:inline">

@@ -1,11 +1,13 @@
+import { Lock } from 'lucide-react'
 import { motion } from 'motion/react'
 import counts from '../data/counts.json'
-import { LEVELS, LEVEL_IDS, mastered } from '../game/logic'
+import { LEVELS, LEVEL_IDS, UNLOCK_AFTER, completedAt, mastered, unlockedLevels } from '../game/logic'
 import type { GameState, Level } from '../game/types'
 
 type Props = { state: GameState; selected: Level; lockedTo?: Level; onSelect: (level: Level) => void }
 
 export function LevelPicker({ state, selected, lockedTo, onSelect }: Props) {
+  const unlocked = unlockedLevels(state)
   return (
     <fieldset>
       <legend className="eyebrow mb-4">Choose your level</legend>
@@ -13,15 +15,25 @@ export function LevelPicker({ state, selected, lockedTo, onSelect }: Props) {
         {LEVEL_IDS.map((id, index) => {
           const { name, tier, blurb } = LEVELS[id]
           const active = id === selected
+          const locked = !unlocked.includes(id)
           const count = mastered(state, id)
+          const previous = LEVEL_IDS[index - 1]
+          const remaining = previous ? UNLOCK_AFTER - completedAt(state, previous) : 0
           return (
             <label
               key={id}
               className={`relative rounded-2xl border bg-surface/70 p-3.5 transition duration-300 has-focus-visible:outline-2 has-focus-visible:outline-accent sm:rounded-3xl sm:p-5 ${
                 active ? 'border-transparent' : 'border-line'
-              } ${lockedTo && !active ? 'opacity-45' : 'cursor-pointer hover:-translate-y-1 hover:border-accent/40'}`}
+              } ${locked ? 'cursor-not-allowed opacity-60' : lockedTo && !active ? 'opacity-45' : 'cursor-pointer hover:-translate-y-1 hover:border-accent/40'}`}
             >
-              <input type="radio" name="level" className="sr-only" checked={active} disabled={Boolean(lockedTo) && !active} onChange={() => onSelect(id)} />
+              <input
+                type="radio"
+                name="level"
+                className="sr-only"
+                checked={active}
+                disabled={locked || (Boolean(lockedTo) && !active)}
+                onChange={() => onSelect(id)}
+              />
               {active && (
                 <motion.span
                   layoutId="level-ring"
@@ -46,10 +58,21 @@ export function LevelPicker({ state, selected, lockedTo, onSelect }: Props) {
                     transition={{ duration: 0.9, ease: 'easeOut', delay: 0.2 }}
                   />
                 </span>
-                <span className="mt-1.5 text-[0.65rem] font-semibold text-muted tabular-nums">
-                  {count}/{counts[id]}
-                  <span className="max-sm:sr-only"> mastered</span>
-                </span>
+                {locked ? (
+                  <span className="mt-1.5 flex items-center gap-1 text-[0.65rem] font-semibold text-muted">
+                    <Lock className="size-3 shrink-0" aria-hidden="true" />
+                    {remaining} to unlock
+                    <span className="sr-only">
+                      {' '}
+                      {LEVELS[previous].name} quests
+                    </span>
+                  </span>
+                ) : (
+                  <span className="mt-1.5 text-[0.65rem] font-semibold text-muted tabular-nums">
+                    {count}/{counts[id]}
+                    <span className="max-sm:sr-only"> mastered</span>
+                  </span>
+                )}
               </span>
             </label>
           )

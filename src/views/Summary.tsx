@@ -1,8 +1,8 @@
 import confetti from 'canvas-confetti'
-import { ArrowUpRight, Check, Flame, Infinity as InfinityIcon, Share2, X } from 'lucide-react'
+import { ArrowUpRight, Check, Flame, House, Infinity as InfinityIcon, Share2, X } from 'lucide-react'
 import { motion } from 'motion/react'
 import { useEffect } from 'react'
-import { AnimatedNumber, Countdown, StarMark } from '../components/ui'
+import { AnimatedNumber, Countdown, LogoMark } from '../components/ui'
 import { rise } from '../components/variants'
 import { DAILY_COUNT, LEVELS, currentStreak, scriptureUrl } from '../game/logic'
 import type { GameState, Question } from '../game/types'
@@ -21,9 +21,10 @@ type Props = {
   pool: Question[]
   celebrate: boolean
   onShare: () => void
+  onKeepGoing: () => void
 }
 
-export function Summary({ state, today, questDate, pool, celebrate, onShare }: Props) {
+export function Summary({ state, today, questDate, pool, celebrate, onShare, onKeepGoing }: Props) {
   const record = state.history[questDate]
   const results = record?.results ?? []
   const score = results.filter(Boolean).length
@@ -73,7 +74,7 @@ export function Summary({ state, today, questDate, pool, celebrate, onShare }: P
           transition={{ type: 'spring', stiffness: 180, damping: 14, delay: 0.15 }}
           className="relative grid size-24 place-items-center rounded-[2rem] bg-linear-to-br from-[#2a6260] to-[#102f37] text-gold-bright shadow-soft"
         >
-          <StarMark className="size-20" />
+          <LogoMark className="size-20" />
         </motion.span>
       </motion.div>
 
@@ -119,19 +120,18 @@ export function Summary({ state, today, questDate, pool, celebrate, onShare }: P
       </motion.div>
 
       <motion.div variants={rise} className="mt-8 flex w-full flex-col gap-3 sm:flex-row">
-        <a href="#/practice" className="btn btn-primary flex-1">
+        <button type="button" className="btn btn-primary flex-1" onClick={onKeepGoing}>
           <InfinityIcon className="size-5" /> Keep going
-        </a>
+        </button>
         <button type="button" className="btn btn-secondary flex-1" onClick={onShare}>
           <Share2 className="size-4" /> Share result
         </button>
       </motion.div>
+      <motion.a variants={rise} href="#/" className="btn btn-secondary mt-3 w-full sm:w-auto sm:min-w-64">
+        <House className="size-5" /> Back to home
+      </motion.a>
       <motion.p variants={rise} className="mt-6 text-sm text-muted">
         Next quest in <strong className="font-bold text-ink"><Countdown /></strong>
-        <span className="mx-2">·</span>
-        <a href="#/" className="font-bold text-accent hover:underline">
-          Home
-        </a>
       </motion.p>
 
       {review.length > 0 && (

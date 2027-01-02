@@ -60,11 +60,13 @@ type Props = {
   salt: string
   choice: string | null
   nextLabel: string
+  /** An optional second action shown beside the primary one once answered. */
+  secondary?: { label: string; onClick: () => void }
   onChoose: (choice: string) => void
   onNext: () => void
 }
 
-export function QuestionView({ question, level, salt, choice, nextLabel, onChoose, onNext }: Props) {
+export function QuestionView({ question, level, salt, choice, nextLabel, secondary, onChoose, onNext }: Props) {
   const options = useMemo(() => optionOrder(question, salt), [question, salt])
   const present = useIsPresent()
   const heading = useRef<HTMLHeadingElement>(null)
@@ -196,9 +198,16 @@ export function QuestionView({ question, level, salt, choice, nextLabel, onChoos
           transition={{ delay: 0.2 }}
           className="fixed inset-x-0 bottom-0 z-10 bg-linear-to-t from-paper via-paper/95 to-transparent px-4 pt-8 pb-[max(1rem,env(safe-area-inset-bottom))] sm:static sm:mt-8 sm:flex sm:justify-end sm:bg-none sm:p-0"
         >
-          <button ref={nextButton} type="button" className="btn btn-primary w-full sm:w-auto sm:px-10" onClick={() => present && onNext()}>
-            {nextLabel} <ArrowRight className="size-5" />
-          </button>
+          <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row-reverse">
+            <button ref={nextButton} type="button" className="btn btn-primary w-full sm:w-auto sm:px-10" onClick={() => present && onNext()}>
+              {nextLabel} <ArrowRight className="size-5" />
+            </button>
+            {secondary && (
+              <button type="button" className="btn btn-secondary w-full sm:w-auto" onClick={() => present && secondary.onClick()}>
+                {secondary.label}
+              </button>
+            )}
+          </div>
         </motion.div>
       )}
     </motion.main>

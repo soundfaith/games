@@ -2,8 +2,8 @@ import { AnimatePresence, MotionConfig, motion } from 'motion/react'
 import { useEffect, useRef, useState, type MouseEvent } from 'react'
 import { flushSync } from 'react-dom'
 import { Header, type Theme } from './components/Header'
-import { Backdrop, StarMark } from './components/ui'
-import { DAILY_COUNT, LEVELS, currentStreak, dateKey, initialState, parseDateKey, todaysQuest } from './game/logic'
+import { Backdrop, LogoMark } from './components/ui'
+import { DAILY_COUNT, LEVELS, activeLevel, currentStreak, dateKey, initialState, parseDateKey, todaysQuest, unlockedLevels } from './game/logic'
 import { useGameState, useQuestions } from './game/store'
 import type { Level } from './game/types'
 import { Home } from './views/Home'
@@ -104,8 +104,8 @@ export default function App() {
   const toastTimer = useRef(0)
   // An unfinished quest keeps its level even if free play switched levels.
   const quest = todaysQuest(state, today)
-  const dailyLevel = quest?.level ?? state.level
-  const level = route === 'daily' ? dailyLevel : state.level
+  const dailyLevel = quest?.level ?? activeLevel(state)
+  const level = route === 'daily' ? dailyLevel : activeLevel(state)
   const { pool, error, retry } = useQuestions(level)
   const playing = route === 'daily' || route === 'practice'
 
@@ -138,7 +138,7 @@ export default function App() {
     }
   }
 
-  const selectLevel = (next: Level) => update((s) => ({ ...s, level: next }))
+  const selectLevel = (next: Level) => update((s) => (unlockedLevels(s).includes(next) ? { ...s, level: next } : s))
 
   const playProps = pool && { state, update, today, pool, level }
 
@@ -185,7 +185,7 @@ export default function App() {
                   </>
                 ) : (
                   <>
-                    <StarMark className="size-16 animate-pulse text-gold-bright" />
+                    <LogoMark className="size-16 animate-pulse text-gold-bright" />
                     <p className="sr-only" role="status">
                       Loading questions
                     </p>

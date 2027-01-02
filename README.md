@@ -27,9 +27,10 @@ npm run build     # production build in dist/
 | Hard | Scholar | 30 |
 
 - **Daily quest:** three questions per day, the same for every player on the same date and level. The day rolls over at local midnight. The level locks after the first answer.
+- **Level ladder:** Medium unlocks after 7 completed Easy quests, and Hard unlocks after 7 completed Medium quests. Once unlocked, you can choose any unlocked level. If your chosen level is locked, the game uses the highest unlocked one.
 - **Day streak:** grows when a day's quest is finished (right or wrong) and resets after a missed day.
 - **Combo:** consecutive correct answers multiply points, up to 2×.
-- **Free play:** unlimited. It serves unseen questions first, then missed ones.
+- **Free play:** unlimited. It serves unseen questions first, then missed ones. After the third daily question, **Keep going** (next to **See results**) continues with bonus questions on the same screen. The results screen has the same button. Bonus questions earn points but don't change the streak.
 
 Progress is stored in the browser's `localStorage`, so it doesn't follow a player across devices or subdomains.
 
